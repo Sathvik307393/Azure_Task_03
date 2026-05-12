@@ -1,0 +1,10 @@
+TASK - 03 : Create a RG inside that create a Vnet
+
+1. Create one resource group
+2. Create a VNet with IP address : 10.0.0.0/16
+3. Create two subnets one Public and one Private
+	IP address of the Public subnet : 10.0.1.0/24
+	IP address of the Private subnet : 10.0.2.0/24
+4. Each subnet must contain a VM
+5. If we deploy an application on the public subnet how are we going to expose that 
+6. If we deploy an application on the private subnet how are we going to expose that. Create a NAT gateway and attach it to the private subnet
